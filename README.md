@@ -10,7 +10,7 @@ A secure, full-stack automated locker management web application developed as a 
 
 ## 🛡️ الجانب الأمني (Cybersecurity Integration)
 تم بناء النظام مع مراعاة معايير البرمجة الآمنة (Secure Coding Practices):
-* **SQL Injection Prevention:** استخدام Parameterized Queries في جميع استعلامات قاعدة البيانات.
+* **SQL Injection Prevention:** استخدام Parameterized Queries في العمليات الرئيسية لقاعدة البيانات.
 * **Input Validation & XSS Mitigation:** التحقق الصارم من صحة مدخلات المستخدم وتصفيتها لمنع هجمات XSS.
 * **Secure Authentication & Session Management:** نظام تسجيل دخول آمن مع إدارة محمية للجلسات والصلاحيات (Role-Based Access).
 
@@ -25,13 +25,13 @@ A secure, full-stack automated locker management web application developed as a 
 ---
 
 ## 📁 وثائق وملفات المشروع (Project Files)
-يمكنك الاطلاع على مستندات المشروع أو تحميل الكود كاملاً من الروابط التالية:
+جميع ملفات المشروع متاحة للمعاينة والتحميل عبر المجلد الرسمي في Google Drive:
 
-* **المستندات الرسمية:**
-  * [📄 التقرير النهائي للمشروع (PDF)](التقرير%20النهائي.pdf)
-  * [📊 العرض التقديمي للمشروع (PPTX)](عرض%20المشروع%20النهائي.pptx)
-* **الكود المصدري:**
-  * [📦 تحميل حزمة المشروع الكاملة (Google Drive)](https://drive.google.com/drive/folders/1ouwaOq_wzN9tgannzHI-eBwmwbBH0wao?usp=drive_link)
+* **[📂 مجلد المشروع الشامل (Google Drive)](https://google.com)** — يتضمن:
+  * 📄 التقرير النهائي للمشروع (`PDF`)
+  * 📊 العرض التقديمي النهائي (`PPTX`)
+  * 🎥 فيديوهات توضيحية لعمل النظام (تسجيل الدخول، إنشاء الحسابات، لوحة التحكم)
+  * 📦 الكود المصدري الكامل (`Locker.rar`)
 
 ---
 
